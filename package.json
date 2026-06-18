@@ -35,7 +35,7 @@
     "fs-extra": "^8.1.0",
     "jsdom": "^15.1.1",
     "luxon": "^1.21.3",
-    "markdown-it": "^8.4.2",
+    "markdown-it": "^14.2.0",
     "markdown-it-anchor": "^5.2.5",
     "node-fetch": "^2.6.0",
     "pre-commit": "^1.2.2",
@@ -60,7 +60,7 @@
     "purge-from-html": "^1.0.3",
     "purgecss": "^2.3.0",
     "rollup": "^2.23.0",
-    "sharp": "^0.25.4",
+    "sharp": "^0.35.1",
     "twitter": "^1.7.1"
   }
 }
